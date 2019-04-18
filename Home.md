@@ -1,4 +1,4 @@
-# tertuloa sfml-radar wikiin
+# tervetuloa sfml-radar wikiin
 
 Tämä on harrastusprojektina aloitettu yksinkertainen lennonjohtopeli, jossa pelaajan tavoitteena on saattaa lentokoneet turvallisesti lähestymisen kautta laskuun. Toisaalta pelissä on myös lähteviä koneita, jotka pitää selvittää oikealle poistumispisteelle.
 
