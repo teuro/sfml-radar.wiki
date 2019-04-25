@@ -1,0 +1,3 @@
+Työkaluissa src/tools/ löytyy mukavia työkaluja syötteiden tarkistamiseen, kulmien laskemiseen ja muihin vastaaviin sinänsä yksinkertaisiin töihin. Tässä artikkelissa esitellään työkaluja ja miten niitä on tarkoitus käyttää. Työkalut on Tools-nimiavaruudessa, joten kutsut ovat Tools::tool_name() tyyppisiä. 
+
+Tools::fix_angle(double angle); Tämä funktio muuttaa yli täyden kierroksen kulmat välillä 0 - 2PI. Yksinkertainen kutsu ja yksinkertainen toimenpide, jolla kulmien laskeminen helpottuu. Esimerkki double angle = 5.875 rad ei muutu mihinkään, koska täysikulma on 6,28 rad. Kulma -0.875 sen sijaan muuttuu 5.40804. 
